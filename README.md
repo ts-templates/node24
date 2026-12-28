@@ -13,6 +13,8 @@ Template for TypeScript project using Node.js v24
 
 ## Local development
 
+Local development and CI use the Corepack bundled with Node.js to run the npm version pinned in `package.json`. CI runs `corepack enable npm` before invoking npm.
+
 ```sh
 nvm install
 nvm use
