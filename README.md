@@ -10,3 +10,14 @@ Template for TypeScript project using Node.js v24
   - Run on Pull request by GitHub Actions
 - Manage Node.js version by [nvm](https://github.com/nvm-sh/nvm)
 - Manage dependency updates by [Renovate](https://renovatebot.com/)
+
+## Local development
+
+```sh
+nvm install
+nvm use
+corepack npm ci
+corepack npm test
+```
+
+Review new dependency install scripts with `corepack npm install-scripts ls`. Deny unnecessary scripts in `allowScripts` and approve only reviewed, exact package versions.
